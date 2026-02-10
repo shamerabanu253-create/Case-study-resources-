@@ -1,0 +1,11 @@
+class ResourceCleanup {
+    public static void main(String[] args) {
+        try {
+            int a = 10 / 0;  // may cause exception
+        } catch (ArithmeticException e) {
+            System.out.println("Exception occurred");
+        } finally {
+            System.out.println("Cleanup done");
+        }
+    }
+}
